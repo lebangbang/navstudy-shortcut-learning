@@ -20,10 +20,16 @@ python -m unittest tests.test_stage12.FlowChecks.test_oracle tests.test_stage12.
 
 ```bash
 python -m tools.check_results
+python -m tools.plot_core_results
 python -m navstudy.stage12_plots --root results/stage12 --out runs/stage12-figures
 ```
 
-`check_results` 从留出折、逐种子事件、方向和长度对照、终点评估及 Jacobian 数据复算 README 中的关键数字。Stage 12 绘图脚本读取现有汇总 CSV，会输出 5 组 PNG 和 SVG 图表。
+`check_results` 从留出折、逐种子事件、方向和长度对照、终点评估及 Jacobian 数据复算 README 中的关键数字。`plot_core_results` 仅依赖 Matplotlib（`python -m pip install matplotlib==3.10.3`），默认在 `runs/core-figures/` 保存以下两张图的 PNG 和 SVG，可用 `--out` 指定输出目录。Stage 12 绘图脚本读取现有汇总 CSV，会输出 5 组 PNG 和 SVG 图表。
+
+| 公开版重绘图 | 数据筛选与统计口径 |
+|---|---|
+| Stage 10 预测误差（[PNG](../figures/stage10/holdout_errors.png) · [SVG](../figures/stage10/holdout_errors.svg)） | 读取 [folds.csv](../results/stage10/stats/folds.csv) 中 `subset=all` 的五个留出折。每个种子在相同的留出模型上比较曲率倒数与常数基线的平均绝对对数误差。共 70 个观测到消退事件的模型，底行对五个种子的误差取平均。 |
+| Stage 11 配对达标步数（[PNG](../figures/stage11/paired_thresholds.png) · [SVG](../figures/stage11/paired_thresholds.svg)） | 读取 [events.csv](../results/stage11/stats/events.csv) 中标记噪声标准差为 0.025 的 Adam、交换位移加倍、半批标记替换三组。各组真实特征尺度为 0.15、无 L2、每步处理 192 条输入。横轴取观测峰值后首次测得 $S\leq0.1$ 的更新步数。五个配对种子在三组中均达到此标记响应阈值。双 OOD 成功率阈值及其他方法见[原始达标图](../figures/stage11/04_times.png)。 |
 
 | 要核对的现象 | 入口 |
 |---|---|
