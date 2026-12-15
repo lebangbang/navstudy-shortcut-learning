@@ -1,0 +1,17 @@
+{
+  "plan_sha256": "61d900840a239bd79246c48069d2d60dc0ab360aea9e978a5908c4038c2b5706",
+  "columns": [
+    "nll",
+    "proposed_norm",
+    "ratio",
+    "applied_norm"
+  ],
+  "seeds": [
+    17,
+    31,
+    47,
+    61,
+    89
+  ],
+  "workers": 5
+}

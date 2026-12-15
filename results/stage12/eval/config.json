@@ -1,0 +1,31 @@
+{
+  "streams_add_seed": {
+    "starts": 1220000,
+    "action": 1221000,
+    "probe": 1222000,
+    "source": 1223000,
+    "large_probe": 1224000,
+    "large_source": 1225000,
+    "historical": 972000
+  },
+  "n": 16,
+  "solver": "explicit midpoint",
+  "samples": [
+    8,
+    32
+  ],
+  "sizes": [
+    128,
+    256
+  ],
+  "navigation": 320,
+  "checkpoints": [
+    0,
+    100,
+    300,
+    650,
+    1300,
+    2600
+  ],
+  "workers": 5
+}

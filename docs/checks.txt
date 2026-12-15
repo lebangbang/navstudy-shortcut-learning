@@ -1,0 +1,50 @@
+test_archived_checkpoint_accepts_four_channels (test_navigation.Fixtures.test_archived_checkpoint_accepts_four_channels) ... ok
+test_configs_propagate_and_training_identity_changes (test_navigation.Fixtures.test_configs_propagate_and_training_identity_changes) ... ok
+test_default_reproduces_archived_four_dimensional_arrays (test_navigation.Fixtures.test_default_reproduces_archived_four_dimensional_arrays) ... ok
+test_dynamics_do_not_rotate_or_clip_position (test_navigation.Fixtures.test_dynamics_do_not_rotate_or_clip_position) ... ok
+test_first_arrival_and_frozen_positions (test_navigation.Fixtures.test_first_arrival_and_frozen_positions) ... ok
+test_marker_intervention_does_not_change_true_features_or_expert (test_navigation.Fixtures.test_marker_intervention_does_not_change_true_features_or_expert) ... ok
+test_only_four_dimensional_models_and_scale_once (test_navigation.Fixtures.test_only_four_dimensional_models_and_scale_once) ... ok
+test_prefix_and_repeated_runs_in_both_policy_modes (test_navigation.Fixtures.test_prefix_and_repeated_runs_in_both_policy_modes) ... ok
+test_radius_transforms_and_bounds (test_navigation.Fixtures.test_radius_transforms_and_bounds) ... ok
+test_all_run_records (test_spectral.SpectralTests.test_all_run_records) ... ok
+test_censoring_and_recrossing (test_spectral.SpectralTests.test_censoring_and_recrossing) ... ok
+test_flow_matches_direct_diagonalization (test_spectral.SpectralTests.test_flow_matches_direct_diagonalization) ... ok
+test_peak_and_decay (test_spectral.SpectralTests.test_peak_and_decay) ... ok
+test_replay_all_final_weights (test_spectral.SpectralTests.test_replay_all_final_weights) ... ok
+test_singular_path_and_uniform_bound (test_spectral.SpectralTests.test_singular_path_and_uniform_bound) ... ok
+test_all_strategies_start_at_same_positions_and_bound_actions (test_stage0b.Stage0BTests.test_all_strategies_start_at_same_positions_and_bound_actions) ... ok
+test_censoring_quantiles_and_wilson_boundaries (test_stage0b.Stage0BTests.test_censoring_quantiles_and_wilson_boundaries) ... ok
+test_expert_reproduces_archived_default_scenarios_and_stage0 (test_stage0b.Stage0BTests.test_expert_reproduces_archived_default_scenarios_and_stage0) ... ok
+test_fixed_actions_are_constant_and_goal_open_loop_points_at_goal (test_stage0b.Stage0BTests.test_fixed_actions_are_constant_and_goal_open_loop_points_at_goal) ... ok
+test_freeze_earliest_hit_and_true_transition (test_stage0b.Stage0BTests.test_freeze_earliest_hit_and_true_transition) ... ok
+test_seeds_reproduce_actions_and_shared_radial_draws (test_stage0b.Stage0BTests.test_seeds_reproduce_actions_and_shared_radial_draws) ... ok
+test_archives_and_replay (test_stage10.Stage10.test_archives_and_replay) ... ok
+test_behavior_and_quadratic_form (test_stage10.Stage10.test_behavior_and_quadratic_form) ... ok
+test_clean_invariance_and_degenerate_head (test_stage10.Stage10.test_clean_invariance_and_degenerate_head) ... ok
+test_cross_checks (test_stage10.Stage10.test_cross_checks) ... ok
+test_fixed_variance_gradient (test_stage10.Stage10.test_fixed_variance_gradient) ... ok
+test_holdout_and_censoring (test_stage10.Stage10.test_holdout_and_censoring) ... ok
+test_orthogonal_isometries (test_stage10.Stage10.test_orthogonal_isometries) ... ok
+test_archived_pairing (test_stage11.TestStage11.test_archived_pairing) ... ok
+test_collinear_trajectories (test_stage11.TestStage11.test_collinear_trajectories) ... ok
+test_effect_records (test_stage11.TestStage11.test_effect_records) ... ok
+test_linear_interpolation (test_stage11.TestStage11.test_linear_interpolation) ... ok
+test_local_norm_controls (test_stage11.TestStage11.test_local_norm_controls) ... ok
+test_no_false_event (test_stage11.TestStage11.test_no_false_event) ... ok
+test_orthogonal (test_stage11.TestStage11.test_orthogonal) ... ok
+test_step_energy_and_integral (test_stage11.TestStage11.test_step_energy_and_integral) ... ok
+test_all_sampling_records (test_stage12.FlowChecks.test_all_sampling_records) ... ok
+test_autograd_and_midpoint (test_stage12.FlowChecks.test_autograd_and_midpoint) ... ok
+test_events_and_derivatives (test_stage12.FlowChecks.test_events_and_derivatives) ... ok
+test_identical_times_and_counts (test_stage12.FlowChecks.test_identical_times_and_counts) ... ok
+test_oracle (test_stage12.FlowChecks.test_oracle) ... ok
+test_paired_summary (test_stage12.FlowChecks.test_paired_summary) ... ok
+test_saved_channel_shares_against_autograd (test_stage12.FlowChecks.test_saved_channel_shares_against_autograd) ... ok
+test_screen (test_stage12.FlowChecks.test_screen) ... ok
+test_shapes_losses_and_gaussian (test_stage12.FlowChecks.test_shapes_losses_and_gaussian) ... ok
+
+----------------------------------------------------------------------
+Ran 45 tests in 28.163s
+
+OK

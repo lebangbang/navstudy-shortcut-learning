@@ -1,0 +1,104 @@
+{
+  "arms": [
+    "G_normal",
+    "G_low",
+    "G_uniform",
+    "F_normal",
+    "F_low",
+    "F_uniform",
+    "F_early",
+    "F_late"
+  ],
+  "seeds": [
+    17,
+    31,
+    47,
+    61,
+    89
+  ],
+  "keys": {
+    "trace": [
+      "step"
+    ],
+    "checks": [
+      "step"
+    ],
+    "robust": [
+      "step",
+      "grid",
+      "n"
+    ],
+    "events": [],
+    "local": [
+      "step",
+      "point"
+    ],
+    "times": [
+      "step",
+      "bin",
+      "tau"
+    ],
+    "finite": [
+      "step",
+      "fraction"
+    ],
+    "solver": [
+      "step",
+      "n"
+    ],
+    "channels": [
+      "step"
+    ],
+    "runs": []
+  },
+  "contrasts": [
+    [
+      "G_low",
+      "G_normal"
+    ],
+    [
+      "F_low",
+      "F_normal"
+    ],
+    [
+      "G_uniform",
+      "G_low"
+    ],
+    [
+      "F_uniform",
+      "F_low"
+    ],
+    [
+      "F_normal",
+      "G_normal"
+    ],
+    [
+      "F_low",
+      "G_low"
+    ],
+    [
+      "F_uniform",
+      "G_uniform"
+    ],
+    [
+      "F_early",
+      "F_uniform"
+    ],
+    [
+      "F_late",
+      "F_uniform"
+    ],
+    [
+      "F_late",
+      "F_early"
+    ],
+    [
+      "F_early",
+      "F_low"
+    ],
+    [
+      "F_late",
+      "F_low"
+    ]
+  ]
+}

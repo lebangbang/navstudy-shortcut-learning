@@ -1,0 +1,26 @@
+{
+  "arms": [
+    "F_normal",
+    "F_low",
+    "F_uniform",
+    "F_early",
+    "F_late"
+  ],
+  "seed_offsets": [
+    1230000,
+    1231000
+  ],
+  "size": 256,
+  "fd_eps": 1e-05,
+  "dtype": "float64",
+  "steps": 16,
+  "checkpoints": [
+    0,
+    100,
+    300,
+    650,
+    1300,
+    2600
+  ],
+  "workers": 4
+}
