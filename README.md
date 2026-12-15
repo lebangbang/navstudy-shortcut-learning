@@ -2,7 +2,7 @@
 
 雷振洋 · 华东师范大学数学科学学院 · 本科研究项目（AI 协作）
 
-**[5 页科研作品集（第 13 版）](docs/portfolio-v13.pdf)** · [39 页综合报告](docs/report.pdf) · [复现指南](docs/reproduction.md) · [研究分工](docs/contributions.md)
+**[5 页科研作品集（第 14 版）](docs/portfolio-v14.pdf)** · [39 页综合报告](docs/report.pdf) · [复现指南](docs/reproduction.md) · [研究分工](docs/contributions.md)
 
 真实目标始终可见，专家也始终根据真实位移行动。训练时，另一条输入却几乎总与目标位移同向。我们利用二维导航的可控设定，在固定任务和动力学的条件下旋转或反转辅助标记，分别测量**固定状态下的标记响应**和**闭环导航成功率**。这让我们能够追问捷径为何形成、为何消退缓慢，以及哪一种干预能缩短依赖时间。
 
